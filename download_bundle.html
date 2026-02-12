@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Descargar bundle del proyecto</title>
+  <style>
+    body { font-family: Arial, sans-serif; background:#111; color:#eee; display:grid; place-items:center; min-height:100vh; margin:0; }
+    .card { max-width:720px; padding:24px; border:1px solid #333; border-radius:12px; background:#1b1b1b; }
+    .btn { display:inline-block; margin-top:12px; padding:12px 18px; border-radius:8px; background:#2f81f7; color:#fff; text-decoration:none; font-weight:700; }
+    code { background:#222; padding:2px 6px; border-radius:6px; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>Descargar bundle del proyecto</h1>
+    <p>
+      Este botón intenta descargar <code>c64_test.bundle</code> desde la misma carpeta.
+      Si no existe, primero créalo con:
+    </p>
+    <pre><code>git bundle create c64_test.bundle --all</code></pre>
+    <a class="btn" href="./c64_test.bundle" download>⬇ Descargar c64_test.bundle</a>
+  </main>
+</body>
+</html>
