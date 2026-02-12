@@ -143,6 +143,17 @@ git push -u origin work:main
 
 Alternativa sin clonar: también puedes generar un parche (`git format-patch`) y aplicarlo en tu repo local con `git am`, pero `bundle` suele ser más simple para “copiar” todo el historial.
 
+
+## Descarga rápida con botón local
+
+Si quieres un botón de descarga, abre `download_bundle.html` en un navegador y pulsa **Descargar c64_test.bundle**.
+
+Antes de eso, crea/actualiza el bundle:
+
+```bash
+git bundle create c64_test.bundle --all
+```
+
 ### Si `git clone` baja un repo “vacío”
 
 Esto pasa cuando **GitHub no tiene commits en ninguna rama publicada** (o no tiene `main` publicada todavía).
